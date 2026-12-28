@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "rimshont",
+  "version": "${version}",
+  "name": "Rimshont",
+  "description": "Original modular client-side presentation, viewmodel, HUD, visual & combat suite for Minecraft 26.2.",
+  "authors": [
+    "galihdirga54-arch"
+  ],
+  "license": "EPL-2.0",
+  "environment": "*",
+  "icon": "assets/rimshont/icon.png",
+  "entrypoints": {
+    "main": [
+      "dev.rimshont.RimshontMod"
+    ],
+    "client": [
+      "dev.rimshont.client.RimshontClient"
+    ],
+    "modmenu": [
+      "dev.rimshont.client.ui.RimshontModMenu"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "rimshont.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
